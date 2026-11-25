@@ -1,1 +1,16 @@
 @import url('https://fonts.googleapis.com/css2?family=Calistoga&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat+Brush&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Luxurious+Script&display=swap');
+
+:root {
+    --rouge: #b8321f;
+    --orange: #e07a2d;
+    --jaune: #e9b730;
+    --marron: #4a2c1d;
+    --marron-clair: #8b5a3c;
+    --vert: #4f6b2f;
+    --creme: #faf5ec;
+    --font-logo: 'Luxurious Script', cursive;
+    --font-titres: 'Calistoga', serif;
+    --font-textes: 'Caveat Brush', cursive;
+}
