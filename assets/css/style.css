@@ -14,3 +14,46 @@
     --font-titres: 'Calistoga', serif;
     --font-textes: 'Caveat Brush', cursive;
 }
+
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+body {
+    position: relative;
+    background-color: var(--creme);
+    text-align: left;
+    font-size: 15px;
+    color: white;
+    font-family: 'Caveat Brush';
+}
+
+header {
+    display: flex;
+    flex-direction: row;    
+    position: sticky;
+    text-align: center;
+    gap: 50px;
+    padding: 10px;
+    background-color: var(--marron);
+}
+
+.logo-header {
+    width: 200px;
+    display: block;
+}
+
+ul {
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+    gap: 20px;
+    list-style: none;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
