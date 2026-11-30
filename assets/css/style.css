@@ -3,13 +3,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Luxurious+Script&display=swap');
 
 :root {
-    --rouge: #b8321f;
-    --orange: #e07a2d;
-    --jaune: #e9b730;
-    --marron: #4a2c1d;
-    --marron-clair: #8b5a3c;
-    --vert: #4f6b2f;
-    --creme: #faf5ec;
+    --rouge: #B8321F;
+    --marron: #4A2C1D;
+    --creme: #FAF5EC;
+    --creme-fonce: #E0D4C7;
+    --beige: #F1E7D6;
+    --creme-texte: #B09C88;
     --font-logo: 'Luxurious Script', cursive;
     --font-titres: 'Calistoga', serif;
     --font-textes: 'Caveat Brush', cursive;
