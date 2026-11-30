@@ -5,26 +5,191 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bon appétit</title>
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
 <body>
     <header>
+        <img src="assets/images/ressources/logo_bon_appetit.png" alt="" class="logo-header">
         <nav>
             <ul>
-                <li><a href="#">bblabla</a></li>
+                <li><a href="#">Réservation</a></li>
+                <li><a href="#">La carte</a></li>
+                <li><a href="#">Galerie</a></li>
+                <li><a href="#">Témoignages</a></li>
+                <li><a href="#">Contact</a></li>
             </ul>
         </nav>
+        <div class="compte">Compte</div>
     </header>
-    <main></main>
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <div class="text-rouge">Restaurant · Cuisine Française</div>
+                <h1>Une table généreuse, un chef passionné</h1>
+                <p>Produits de saison, recettes de caractère et accueil chaleureux.<br> Réservez votre table en ligne
+                    sans décrocher le téléphone</p>
+                <div class="reservation">Réserver un table</div>
+            </div>
+            <div class="hero-content">
+                <img src="assets/ressources/chef_dark.jpg">
+            </div>
+        </section>
+        <section class="reservation">
+            <div class="texte-en-tete-section">
+                <p class="text-rouge">RÉSERVATION</p>
+                <h2>Réserver votre table</h2>
+                <p>Indiquez votre nom, l'heure souhaitée et le nombre de convives. Nous confirmons votre réservation
+                    rapidement.</p>
+            </div>
+            <form action="" method="get">
+                <label for="nom">Nom</label>
+                <input type="text" id="nom" name="nom" required>
+
+                <div class="ligne-champs">
+                    <label for="heure">Heure de réservation</label>
+                    <input type="time" id="heure" name="heure" required>
+
+                    <label for="personnes">Nombre de personnes</label>
+                    <input type="number" id="personnes" name="personnes" min="1" required>
+                </div>
+
+                <button type="submit">Confirmer la réservation</button>
+            </form>
+        </section>
+        <section class="section-carte">
+            <div class="div-carte">
+                <div class="texte-en-tete-section">
+                    <p class="text-rouge">LA CARTE</p>
+                    <h2>Nos plats à la carte</h2>
+                    <p>Une cuisine de saison, préparée chaque jour.</p>
+                </div>
+                <div class="grille-menu">
+                    <div class="carte-menu">
+                        <img src="assets/images/ressources/food_1_dark.jpg" alt="Filet de boeuf aux girolles"
+                            class="img-menu">
+                        <p class="de-saison">De saison</p>
+                        <h3>Filet de boeuf aux girolles</h3>
+                        <p>Viande et champignons sautés.</p>
+                    </div>
+                    <div class="carte-menu">
+                        <img src="assets/images/ressources/food_4_dark.jpg" alt="Burger gastronomique" class="img-menu">
+                        <p class="de-saison">De saison</p>
+                        <h3>Burger gastronomique</h3>
+                        <p>Steak épais, pain brioché et oignons.</p>
+                    </div>
+                    <div class="carte-menu">
+                        <img src="assets/images/ressources/food_5_dark.jpg" alt="Gambas en sauce" class="img-menu">
+                        <p class="de-saison">De saison</p>
+                        <h3>Gambas en sauce</h3>
+                        <p>Crevettes géantes crémeuses.</p>
+                    </div>
+                    <div class="carte-menu">
+                        <img src="assets/images/ressources/food_6_dark.jpg" alt="Entrée de saumon" class="img-menu">
+                        <p class="de-saison">De saison</p>
+                        <h3>Entrée de saumon</h3>
+                        <p>Tranches de saumon et pousses vertes.</p>
+                    </div>
+                    <div class="carte-menu">
+                        <img src="assets/images/ressources/food_11_dark.jpg" alt="Asperges aux amandes"
+                            class="img-menu">
+                        <p class="de-saison">De saison</p>
+                        <h3>Asperges aux amandes</h3>
+                        <p>Salade d'asperges blanches, roquette et amandes.</p>
+                    </div>
+                    <div class="carte-menu">
+                        <img src="assets/images/ressources/food_10_dark.jpg" alt="Tataki de thon" class="img-menu">
+                        <p class="de-saison">De saison</p>
+                        <h3>Tataki de thon</h3>
+                        <p>Thon mi-cuit et sauce relevée.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="div-galerie">
+                <div class="texte-en-tete-section">
+                    <p class="text-rouge">GALERIE</p>
+                    <h2>Les plus belles réalisations du chef</h2>
+                </div>
+                <div class="grille-galerie">
+                    <img src="assets/images/ressources/venue_2_dark.jpg" alt="Salle du restaurant" class="img-galerie"
+                        id="img-galerie-1">
+                    <img src="assets/images/ressources/food_8_dark.jpg" alt="Photo plat" class="img-galerie"
+                        id="img-galerie-2">
+                    <img src="assets/images/ressources/event_2_dark.jpg" alt="Photo plat" class="img-galerie"
+                        id="img-galerie-3">
+                    <img src="assets/images/ressources/event_3_dark.jpg" alt="Photo plat" class="img-galerie"
+                        id="img-galerie-4">
+                    <img src="assets/images/ressources/venue_1_dark.jpg" alt="Salle du restaurant" class="img-galerie"
+                        id="img-galerie-5">
+                    <img src="assets/images/ressources/cover_dark.jpg" alt="Photo plat" class="img-galerie"
+                        id="img-galerie-6">
+                </div>
+            </div>
+        </section>
+        <section class="avis">
+            <p class="text-rouge">TEMOIGNAGES</p>
+            <h2>Ils ont aimé</h2>
+            <div class="card-avis">
+                <p>⭐️⭐️⭐️⭐️⭐️</p>
+                <p>Réservé en ligne en 30 secondes, table prête à l'arrivée. Le boeuf bourguignon est exceptionnel”</p>
+                <div class="compte">
+                    <img src="assets/images/ressources/testimonial_1_dark.jpg" class="icon-pdp">
+                    <div class="pseudo-date">
+                        <p>Julien Moreau</p>
+                        <p>Publié le 3 novembre 2026</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card-avis">
+                <p>⭐️⭐️⭐️⭐️⭐️</p>
+                <p>Réservé en ligne en 30 secondes, table prête à l'arrivée. Le boeuf bourguignon est exceptionnel”</p>
+                <div class="compte">
+                    <img src="assets/images/ressources/testimonial_2_dark.jpg" class="icon-pdp">
+                    <div class="pseudo-date">
+                        <p>Julien Moreau</p>
+                        <p>Publié le 3 novembre 2026</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card-avis">
+                <p>⭐️⭐️⭐️⭐️⭐️</p>
+                <p>Réservé en ligne en 30 secondes, table prête à l'arrivée. Le boeuf bourguignon est exceptionnel”</p>
+                <div class="compte">
+                    <img src="assets/images/ressources/testimonial_3_dark.jpg" class="icon-pdp">
+                    <div class="pseudo-date">
+                        <p>Julien Moreau</p>
+                        <p>Publié le 3 novembre 2026</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
     <footer>
         <div class="footer-haut">
-            <div class="footer-logo"></div>
-            <div class="footer-adresse"></div>
-            <div class="footer-horaires"></div>
-            <div class="footer-contact"></div>
+            <div class="footer-logo">
+                <img src="assets/images/ressources/logo_bon_appetit.png" alt="" class="logo-footer">
+            </div>
+            <div class="footer-adresse">
+                <h3>Adresse</h3>
+                <p>7 rue Léon Blum</p>
+                <p>80000 Amiens, France</p>
+            </div>
+            <div class="footer-horaires">
+                <h3>Horaires</h3>
+                <p>Mar–Sam : 12h–14h30, 19h–22h30</p>
+                <p>Dim : 12h–15h</p>
+                <p>Lundi : fermé</p>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact</h3>
+                <p>[01 23 45 67 89]</p>
+                <p>contact@bon-appetit.fr</p>
+                <p>Instagram · Facebook</p>
+            </div>
         </div>
         <div class="footer-bas">
-            <p>© 2026 Bon Appétit · Crédits : site réalisé par Tristan et Maëlyne</p>
+            <p>© 2026 Bon Appétit, restaurant de Michel Bouillon, chef et gérant · Crédits : site réalisé par Tristan et
+                Maëlyne</p>
             <p>Mentions légales</p>
         </div>
     </footer>
