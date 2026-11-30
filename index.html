@@ -9,21 +9,47 @@
 
 <body>
     <header>
+        <img src="assets/ressources/logo_bon_appetit.png" alt="">
         <nav>
             <ul>
-                <li><a href="#">Reservation</a></li>
-                <li><a href="#">Les plats à la carte</a></li>
-                <li><a href="#">Les plus belles réalisation du chef</a></li>
-                <li><a href="#">Ils ont aimé</a></li>
+                <li><a href="#">Réservation</a></li>
+                <li><a href="#">La carte</a></li>
+                <li><a href="#">Galerie</a></li>
+                <li><a href="#">Témoignages</a></li>
+                <li><a href="#">Contact</a></li>
             </ul>
         </nav>
+        <div class="compte">Compte</div>
     </header>
     <main>
-        
+        <section class="reservation">
+            <div class="texte-reservation">
+                <p class="text-rouge">RÉSERVATION</p>
+                <h2>Réserver votre table</h2>
+                <p>Indiquez votre nom, l'heure souhaitée et le nombre de convives. Nous confirmons votre réservation
+                    rapidement.</p>
+            </div>
+            <form action="" method="get">
+                <label for="nom">Nom</label>
+                <input type="text" id="nom" name="nom" required>
+
+                <div class="ligne-champs">
+                    <label for="heure">Heure de réservation</label>
+                    <input type="time" id="heure" name="heure" required>
+
+                    <label for="personnes">Nombre de personnes</label>
+                    <input type="number" id="personnes" name="personnes" min="1" required>
+                </div>
+
+                <button type="submit">Confirmer la réservation</button>
+            </form>
+        </section>
     </main>
     <footer>
         <div class="footer-haut">
-            <div class="footer-logo"></div>
+            <div class="footer-logo">
+                <img src="assets/ressources/logo_bon_appetit.png" alt="">
+            </div>
             <div class="footer-adresse">
                 <h3>Adresse</h3>
                 <p>7 rue Léon Blum</p>
