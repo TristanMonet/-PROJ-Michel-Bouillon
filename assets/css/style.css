@@ -13,3 +13,99 @@
     --font-titres: 'Calistoga', serif;
     --font-textes: 'Caveat Brush', cursive;
 }
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    box-sizing: border-box;
+}
+
+img {
+    width: 100px;
+}
+
+/* Footer */
+
+footer {
+    background-color: var(--marron);
+    padding: 30px;
+}
+
+.footer-haut,
+.footer-bas {
+    width: 90%;
+    margin: 0 auto;
+}
+
+.footer-haut {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    text-align: center;
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+
+.logo-footer {
+    width: 40vw;
+    height: auto;
+}
+
+.footer-haut h3 {
+    font-family: var(--font-titres);
+    font-size: 1.3em;
+    font-weight: 400;
+    color: var(--beige);
+}
+
+.footer-haut p {
+    font-family: var(--font-textes);
+    font-size: 1em;
+    line-height: 1.7;
+    color: var(--creme-texte);
+}
+
+.footer-bas {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid var(--creme-texte);
+}
+
+.footer-bas p {
+    font-family: var(--font-textes);
+    font-size: 1em;
+    color: var(--creme-texte);
+}
+
+
+@media (min-width: 768px) {
+    .footer-haut {
+        flex-direction: row;
+        align-items: flex-start;
+        justify-content: space-between;
+        text-align: left;
+    }
+
+    .logo-footer {
+        width: 10vw;
+    }
+
+    .footer-bas {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 0;
+        text-align: left;
+    }
+}
+
+
+/* Fin du footer */
