@@ -193,6 +193,19 @@ form {
     margin-bottom: 60px;
 }
 
+.ligne-champs {
+    display: flex;
+    flex-direction: column;
+    gap: 15=0px;
+}
+
+input {
+    margin-bottom: 30px;
+    border: #B09C88 solid 1px;
+    height: 5vh;
+    border-radius: 10px;
+}
+
 
 
 /* Fin section réservation */
