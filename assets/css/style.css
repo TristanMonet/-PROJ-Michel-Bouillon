@@ -160,7 +160,7 @@ footer {
 }
 
 
-@media (min-width: 768px) {
+@media screen and (min-width: 768px) {
     .footer-haut {
         flex-direction: row;
         align-items: flex-start;
