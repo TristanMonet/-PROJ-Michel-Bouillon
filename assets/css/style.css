@@ -111,7 +111,7 @@ nav a:hover::after {
 @media (max-width: 768px) {
 
     header {
-        position: static;      
+        position: static;
         flex-direction: column;
         justify-content: center;
         gap: 16px;
@@ -123,7 +123,7 @@ nav a:hover::after {
     }
 
     nav ul {
-        justify-content: center;  
+        justify-content: center;
         gap: 12px 32px;
     }
 
@@ -156,13 +156,6 @@ nav a:hover::after {
     flex: 1;
 }
 
-.text-rouge {
-    color: var(--rouge);
-    font-size: 1.1rem;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-}
-
 .hero-text p {
     max-width: 520px;
     color: var(--marron-clair);
@@ -180,9 +173,9 @@ nav a:hover::after {
     border-top-right-radius: 20%;
 }
 
-@media (max-width: 768px) { 
+@media (max-width: 768px) {
     .hero {
-        flex-direction: column-reverse;  
+        flex-direction: column-reverse;
         align-items: stretch;
         gap: 32px;
         padding: 40px 10%;
@@ -195,8 +188,8 @@ nav a:hover::after {
 
     .hero-content img {
         height: auto;
-        aspect-ratio: 1 / 1;             
-        border-top-left-radius: 30%;     
+        aspect-ratio: 1 / 1;
+        border-top-left-radius: 30%;
         border-top-right-radius: 30%;
     }
 
@@ -223,14 +216,6 @@ nav a:hover::after {
     padding: 80px 24px;
     max-width: 1200px;
     margin: 0 auto;
-}
-
-.text-rouge {
-    color: #b03a3a;
-    font-weight: 700;
-    letter-spacing: 3px;
-    font-size: 0.9rem;
-    margin-bottom: 8px;
 }
 
 .texte-en-tete-section {
@@ -493,7 +478,7 @@ section.reservation h2+p {
 
 .text-rouge {
     font-family: var(--font-textes);
-    font-size: 0.9em;
+    font-size: 20px;
     color: var(--rouge);
 }
 
