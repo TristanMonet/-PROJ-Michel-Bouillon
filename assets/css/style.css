@@ -156,6 +156,174 @@ nav a:hover::after {
     border-top-right-radius: 20%;
 }
 
+/* Section des plats */
+.section-carte {
+    display: flex;
+    flex-direction: column;
+}
+
+.div-carte {
+    display: flex;
+    flex-direction: column;
+    padding: 5%;
+    padding: 80px 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.text-rouge {
+    color: #b03a3a;
+    font-weight: 700;
+    letter-spacing: 3px;
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+}
+
+.texte-en-tete-section {
+    font-size: 2.4rem;
+    margin-bottom: 12px;
+}
+
+.texte-en-tete-section-plat {
+    display: flex;
+    flex-direction: column; 
+    margin-bottom: 48px;
+}
+
+.grille-menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+}
+
+.carte-menu {
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--beige);
+    color: var(--marron);
+    border-radius: 16px;
+}
+
+.img-menu {
+    width: 100%;
+    height: 240px;
+    margin-bottom: 24px;
+}
+
+.de-saison {
+    align-self: flex-start;
+    margin: 0 32px 16px;
+    padding: 4px 16px;
+    background-color: var(--rouge);
+    color: white;
+    border-radius: 999px;
+    font-size: 1rem;
+}
+
+.carte-menu h3 {
+    margin: 0 32px 8px;
+    font-size: 1.6rem;
+    color: var(--marron);
+}
+
+.carte-menu h3 + p {
+    margin: 0 32px;
+    color: var(--marron);
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+@media (max-width: 992px) {
+    .carte-menu {
+        flex: 0 0 calc((100% - 32px) / 2);
+    }
+}
+
+@media (max-width: 600px) {
+    .carte-menu {
+        flex: 0 0 100%; 
+    }
+
+    .texte-en-tete-section h2 {
+        font-size: 1.9rem;
+    }
+}
+
+/* Section galeries */
+
+.div-galerie {
+    padding: 80px 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.texte-en-tete-section-galerie {
+    text-align: left;
+    margin-bottom: 48px;
+}
+
+.grille-galerie {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 125px;
+    gap: 12px;
+}
+
+.img-galerie {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#img-galerie-1 {
+    grid-column: 1;
+    grid-row: 1 / 3;
+}
+
+#img-galerie-2 {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+#img-galerie-4 {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+#img-galerie-3 {
+    grid-column: 3;
+    grid-row: 1;
+}
+
+#img-galerie-5 {
+    grid-column: 3;
+    grid-row: 2 / 4;
+}
+
+#img-galerie-6 {
+    grid-column: 1 / 3;
+    grid-row: 3;
+}
+
+@media (max-width: 768px) {
+
+    .grille-galerie {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 160px;
+    }
+
+    /* On annule les placements de la mosaïque : les images se rangent dans l'ordre du HTML */
+    #img-galerie-1,
+    #img-galerie-2,
+    #img-galerie-3,
+    #img-galerie-4,
+    #img-galerie-5,
+    #img-galerie-6 {
+        grid-column: auto;
+        grid-row: auto;
+    }
+}
 
 /* Section réservation */
 
