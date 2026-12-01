@@ -147,7 +147,7 @@ nav a:hover::after {
 
 .hero-content img {
     width: 100%;
-    aspect-ratio: 4 / 5;
+    height: 70vh;
     object-fit: cover;
     border-bottom: 8px solid var(--jaune);
     border-radius: 200px 200px var(--rayon) var(--rayon);
@@ -156,6 +156,96 @@ nav a:hover::after {
     border-top-right-radius: 20%;
 }
 
+
+/* Section réservation */
+
+section.reservation {
+    background-color: #4A2C1D;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    padding-top: 80px;
+}
+
+.texte-en-tete-section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.reservation h2 {
+    color: white;
+}
+
+h2+p {
+    color: var(--creme-texte);
+}
+
+form {
+    background-color: var(--creme);
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 10px;
+    margin: 10px;
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+
+.ligne-champs {
+    display: flex;
+    flex-direction: column;
+    gap: 15=0px;
+}
+
+input {
+    margin-bottom: 30px;
+    border: #B09C88 solid 1px;
+    height: 5vh;
+    border-radius: 10px;
+}
+
+button {
+    background-color: var(--rouge);
+    color: white;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+}
+
+@media (min-width: 768px) {
+    section.reservation {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 60px;
+        padding-top: 65px;
+        padding-bottom: 65px;
+        padding-left: 100px;
+        padding-right: 100px;
+    }
+
+    .texte-en-tete-section {
+        flex: 1;
+        max-width: 40vw;
+    }
+
+    form {
+        flex: 1;
+        max-width: 40vw;
+    }
+
+    .ligne-champs {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto auto;
+        grid-auto-flow: column;
+        gap: 10px;
+    }
+}
+
+/* Fin section réservation */
 
 /* Section avis */
 
