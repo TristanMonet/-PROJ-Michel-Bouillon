@@ -9,6 +9,7 @@
     --creme-fonce: #E0D4C7;
     --beige: #F1E7D6;
     --creme-texte: #B09C88;
+    --jaune: #d6bc00;
     --font-logo: 'Luxurious Script', cursive;
     --font-titres: 'Calistoga', serif;
     --font-textes: 'Caveat Brush', cursive;
@@ -168,7 +169,7 @@ nav a:hover::after {
 
 .hero-text p {
     max-width: 520px;
-    color: var(--marron-clair);
+    color: var(--marron);
     font-size: 1.25rem;
 }
 
