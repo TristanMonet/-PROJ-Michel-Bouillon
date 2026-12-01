@@ -159,7 +159,7 @@ nav a:hover::after {
 
 /* Section réservation */
 
-.reservation {
+section.reservation {
     background-color: #4A2C1D;
     display: flex;
     flex-direction: column;
@@ -214,6 +214,36 @@ button {
     border: none;
 }
 
+@media (min-width: 768px) {
+    section.reservation {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 60px;
+        padding-top: 65px;
+        padding-bottom: 65px;
+        padding-left: 100px;
+        padding-right: 100px;
+    }
+
+    .texte-en-tete-section {
+        flex: 1;
+        max-width: 40vw;
+    }
+
+    form {
+        flex: 1;
+        max-width: 40vw;
+    }
+
+    .ligne-champs {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto auto;
+        grid-auto-flow: column;
+        gap: 10px;
+    }
+}
 
 /* Fin section réservation */
 
