@@ -108,6 +108,30 @@ nav a:hover::after {
     width: 100%;
 }
 
+@media (max-width: 768px) {
+
+    header {
+        position: static;      
+        flex-direction: column;
+        justify-content: center;
+        gap: 16px;
+        padding: 24px 5%;
+    }
+
+    .logo-header {
+        width: 130px;
+    }
+
+    nav ul {
+        justify-content: center;  
+        gap: 12px 32px;
+    }
+
+    nav a {
+        font-size: 1rem;
+    }
+}
+
 /* Hero */
 .hero {
     display: flex;
@@ -154,6 +178,36 @@ nav a:hover::after {
     box-shadow: var(--ombre);
     border-top-left-radius: 20%;
     border-top-right-radius: 20%;
+}
+
+@media (max-width: 768px) { 
+    .hero {
+        flex-direction: column-reverse;  
+        align-items: stretch;
+        gap: 32px;
+        padding: 40px 10%;
+    }
+
+    .hero-text,
+    .hero-content {
+        flex: none;
+    }
+
+    .hero-content img {
+        height: auto;
+        aspect-ratio: 1 / 1;             
+        border-top-left-radius: 30%;     
+        border-top-right-radius: 30%;
+    }
+
+    .hero-text h1 {
+        font-size: 2.4rem;
+        line-height: 1.2;
+    }
+
+    .hero-text p {
+        font-size: 1rem;
+    }
 }
 
 /* Section des plats */
