@@ -173,6 +173,14 @@ nav a:hover::after {
     border-top-right-radius: 20%;
 }
 
+.hero .reservation {
+    background-color: var(--rouge);
+    padding: 10px;
+    border-radius: 20px;
+    font-size: 0.7em;
+    color: white;
+}
+
 @media (max-width: 768px) {
     .hero {
         flex-direction: column-reverse;
