@@ -147,7 +147,7 @@ nav a:hover::after {
 
 .hero-content img {
     width: 100%;
-    aspect-ratio: 4 / 5;
+    height: 70vh;
     object-fit: cover;
     border-bottom: 8px solid var(--jaune);
     border-radius: 200px 200px var(--rayon) var(--rayon);
@@ -156,6 +156,46 @@ nav a:hover::after {
     border-top-right-radius: 20%;
 }
 
+
+/* Section réservation */
+
+.reservation {
+    background-color: #4A2C1D;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    padding-top: 80px;
+}
+
+.texte-en-tete-section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.reservation h2 {
+    color: white;
+}
+
+h2+p {
+    color: var(--creme-texte);
+}
+
+form {
+    background-color: var(--creme);
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 10px;
+    margin: 10px;
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+
+
+
+/* Fin section réservation */
 
 /* Section avis */
 
