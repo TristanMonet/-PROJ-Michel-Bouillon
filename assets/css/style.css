@@ -156,6 +156,84 @@ nav a:hover::after {
     border-top-right-radius: 20%;
 }
 
+.section-carte {
+    display: flex;
+    flex-direction: column;
+}
+
+.div-carte {
+    display: flex;
+    flex-direction: column;
+    padding: 5%;
+    padding: 80px 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.text-rouge {
+    color: #b03a3a;
+    font-weight: 700;
+    letter-spacing: 3px;
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+}
+
+.texte-en-tete-section {
+    font-size: 2.4rem;
+    margin-bottom: 12px;
+}
+
+.texte-en-tete-section-plat {
+    display: flex;
+    flex-direction: column; 
+    margin-bottom: 48px;
+}
+
+.grille-menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+}
+
+.carte-menu {
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--beige);
+    color: var(--marron);
+    border-radius: 16px;
+}
+
+.img-menu {
+    width: 100%;
+    height: 240px;
+    margin-bottom: 24px;
+}
+
+.de-saison {
+    align-self: flex-start;
+    margin: 0 32px 16px;
+    padding: 4px 16px;
+    background-color: var(--rouge);
+    color: white;
+    border-radius: 999px;
+    font-size: 1rem;
+}
+
+.carte-menu h3 {
+    margin: 0 32px 8px;
+    font-size: 1.6rem;
+    color: var(--marron);
+}
+
+.carte-menu h3 + p {
+    margin: 0 32px;
+    color: var(--marron);
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+
 
 /* Section avis */
 
