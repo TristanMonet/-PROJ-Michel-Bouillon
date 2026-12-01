@@ -186,7 +186,7 @@ nav a:hover::after {
 
 .texte-en-tete-section-plat {
     display: flex;
-    flex-direction: column; 
+    flex-direction: column;
     margin-bottom: 48px;
 }
 
@@ -227,26 +227,26 @@ nav a:hover::after {
     color: var(--marron);
 }
 
-.carte-menu h3 + p {
+.carte-menu h3+p {
     margin: 0 32px;
     color: var(--marron);
-    font-size: 1rem;
+    font-size: 1em;
     line-height: 1.5;
 }
 
-@media (max-width: 992px) {
-    .carte-menu {
-        flex: 0 0 calc((100% - 32px) / 2);
-    }
-}
 
-@media (max-width: 600px) {
+@media (max-width: 768px) {
     .carte-menu {
-        flex: 0 0 100%; 
+        flex: 0 0 100%;
     }
 
     .texte-en-tete-section h2 {
         font-size: 1.9rem;
+    }
+
+    .section-carte {
+        padding-left: 10px;
+        padding-right: 10px;
     }
 }
 
@@ -339,6 +339,7 @@ section.reservation {
     display: flex;
     flex-direction: column;
     gap: 15px;
+    padding-left: 15px;
 }
 
 .reservation h2 {
@@ -380,6 +381,10 @@ button {
     padding: 10px;
     border-radius: 20px;
     border: none;
+}
+
+section.reservation h2+p {
+    font-size: 0.5em;
 }
 
 @media (min-width: 768px) {
