@@ -96,7 +96,8 @@ header {
 
 .logo-header {
     width: 150px;
-    height: auto;
+    height: 90px;
+    object-fit: cover;
 }
 
 header .reservation {
