@@ -1,3 +1,4 @@
+/* Importation des polices */
 @import url('https://fonts.googleapis.com/css2?family=Calistoga&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Caveat+Brush&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Luxurious+Script&display=swap');
@@ -17,7 +18,9 @@
 
 * {
     margin: 0%;
+    /* Supprime les marges externes par défaut du navigateur */
     padding: 0%;
+    /* Supprime les marges internes par défaut du navigateur */
 }
 
 body {
@@ -26,20 +29,26 @@ body {
     font-family: var(--font-textes);
     font-size: 20px;
     line-height: 1.5;
+    /* définit la hauteur des lignes et leur espacement */
 }
 
 img {
     max-width: 100%;
+    /* Une image ne dépasse jamais la largeur de son conteneur (responsive) */
     display: block;
+    /* définit le mode d'affichage de l'élément */
 }
 
 a {
     color: inherit;
+    /* Le lien reprend la couleur de son parent (pas de bleu par défaut) */
     text-decoration: none;
+    /* Enlève le soulignement des liens */
 }
 
 ul {
     list-style: none;
+    /* Enlève les puces */
 }
 
 h1,
@@ -47,29 +56,42 @@ h2,
 h3 {
     font-family: var(--font-titres);
     font-weight: 400;
+    /* Graisse normale (évite le gras par défaut) */
     line-height: 1.15;
+    /* Interligne serré pour les titres */
 }
 
 h1 {
     font-size: clamp(2.2rem, 5vw, 3.8rem);
+    /* Taille fluide : minimum 2.2rem, idéale 5% de la largeur d'écran, maximum 3.8rem */
 }
 
 h2 {
     font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+    /* Taille fluide : entre 1.8rem et 2.6rem */
 }
 
 header {
     position: sticky;
+    /* Le header reste collé en haut quand on défile */
     top: 0;
+    /* Se colle à 0 px du haut de la fenêtre */
     z-index: 100;
+    /* Passe au-dessus des autres éléments */
     display: flex;
+    /* Active Flexbox : éléments côte à côte */
     align-items: center;
+    /* Centre les éléments verticalement */
     justify-content: space-between;
+    /* Répartit les éléments avec l'espace entre eux */
     gap: 30px;
+    /* Espace de 30 px entre les éléments */
     padding: 10px 5%;
+    /* Marge interne : 10 px haut/bas, 5% gauche/droite */
     background-color: var(--marron);
     color: white;
     box-shadow: 0 2px 12px rgba(0, 0, 0, .25);
+    /* Ombre sous le header : décalage vertical 2px, flou 12px, noir à 25% */
 }
 
 .logo-header {
@@ -83,6 +105,7 @@ header .reservation {
     padding-left: 10px;
     padding-right: 10px;
     border-radius: 20px;
+    /* Coins arrondis */
     font-size: 0.7em;
     color: white;
 }
@@ -90,43 +113,60 @@ header .reservation {
 nav ul {
     display: flex;
     flex-wrap: wrap;
+    /* Les liens passent à la ligne si manque de place */
     gap: 32px;
 }
 
 nav a {
     position: relative;
+    /* Sert de repère pour positionner le soulignement (::after) */
     padding: 4px 0;
+    /* 4 px de marge interne en haut et en bas */
     font-size: 1.15rem;
     transition: color .2s;
+    /* Changement de couleur progressif en 0,2 seconde */
 }
 
+/* Pseudo-élément ::after : élément virtuel ajouté après chaque lien du nav (le trait animé) */
 nav a::after {
     content: "";
+    /* Contenu vide, obligatoire pour afficher le pseudo-élément */
     position: absolute;
+    /* Positionné par rapport au lien (position: relative) */
     left: 0;
     bottom: 0;
     width: 0;
+    /* Largeur nulle de base : le trait est invisible */
     height: 2px;
+    /* Épaisseur du trait : 2 px */
     background: var(--rouge);
     transition: width .25s;
+    /* Le trait s'agrandit progressivement en 0,25 s */
 }
 
+/* Pseudo-classe :hover : quand la souris passe sur un lien du nav */
 nav a:hover {
     color: var(--jaune);
 }
 
+/* Au survol, le trait ::after du lien */
 nav a:hover::after {
     width: 100%;
+    /* Le trait prend toute la largeur du lien */
 }
 
 @media (max-width: 768px) {
 
     header {
         position: static;
+        /* Le header ne reste plus collé en haut */
         flex-direction: column;
+        /* Éléments empilés verticalement */
         justify-content: center;
+        /* Centrés dans l'axe vertical */
         gap: 16px;
         padding: 24px 5%;
+        /* Marge interne : 24 px haut/bas, 5% côtés */
     }
 
     .logo-header {
@@ -136,6 +176,7 @@ nav a:hover::after {
     nav ul {
         justify-content: center;
         gap: 12px 32px;
+        /* Espace de 12 px entre les lignes, 32 px entre les colonnes */
     }
 
     nav a {
@@ -152,6 +193,7 @@ nav a:hover::after {
     gap: 60px;
     max-width: 1300px;
     margin: 0 auto;
+    /* Centre la section horizontalement (marges auto à gauche/droite) */
     padding: 80px 5%;
 }
 
@@ -159,12 +201,15 @@ nav a:hover::after {
     display: flex;
     flex-direction: column;
     flex: 1.1;
+    /* Prend 1.1 part d'espace (un peu plus que l'image) */
     align-items: flex-start;
+    /* Alignés à gauche */
     gap: 22px;
 }
 
 .hero-content {
     flex: 1;
+    /* Prend 1 part d'espace disponible */
 }
 
 .hero-text p {
@@ -177,8 +222,11 @@ nav a:hover::after {
     width: 100%;
     height: 70vh;
     object-fit: cover;
+    /* L'image remplit la zone en étant recadrée sans déformation */
     border-top-left-radius: 20%;
+    /* Coin haut gauche arrondi */
     border-top-right-radius: 20%;
+    /* Coin haut droit arrondi */
 }
 
 .hero .reservation {
@@ -192,7 +240,9 @@ nav a:hover::after {
 @media (max-width: 768px) {
     .hero {
         flex-direction: column-reverse;
+        /* Empilé verticalement, ordre inversé (image au-dessus du texte) */
         align-items: stretch;
+        /* Les éléments s'étirent sur toute la largeur */
         gap: 32px;
         padding: 40px 10%;
     }
@@ -200,11 +250,13 @@ nav a:hover::after {
     .hero-text,
     .hero-content {
         flex: none;
+        /* Désactive la répartition flex : taille naturelle */
     }
 
     .hero-content img {
         height: auto;
         aspect-ratio: 1 / 1;
+        /* Image carrée (ratio 1:1) */
         border-top-left-radius: 30%;
         border-top-right-radius: 30%;
     }
@@ -212,6 +264,7 @@ nav a:hover::after {
     .hero-text h1 {
         font-size: 2.4rem;
         line-height: 1.2;
+        /* Interligne un peu plus aéré */
     }
 
     .hero-text p {
@@ -272,16 +325,19 @@ nav a:hover::after {
 
 .de-saison {
     align-self: flex-start;
+    /* Aligné à gauche, sans s'étirer sur toute la largeur */
     margin: 0 32px 16px;
+    /* Marges : 0 haut, 32 px côtés, 16 px bas */
     padding: 4px 16px;
     background-color: var(--rouge);
     color: white;
-    border-radius: 999px;
+    border-radius: 50px;
     font-size: 1rem;
 }
 
 .carte-menu h3 {
     margin: 0 32px 8px;
+    /* Marges : 0 haut, 32 px côtés, 8 px bas */
     font-size: 1.6rem;
     color: var(--marron);
 }
@@ -297,6 +353,7 @@ nav a:hover::after {
 @media (max-width: 768px) {
     .carte-menu {
         flex: 0 0 100%;
+        /* Ne grandit ni ne rétrécit, base de 100% : une carte par ligne */
     }
 
     .texte-en-tete-section h2 {
@@ -319,13 +376,17 @@ nav a:hover::after {
 
 .texte-en-tete-section-galerie {
     text-align: left;
+    /* Texte aligné à gauche */
     margin-bottom: 48px;
 }
 
 .grille-galerie {
     display: grid;
+    /* Met les éléments en grille */
     grid-template-columns: repeat(3, 1fr);
+    /* 3 colonnes de largeur égale */
     grid-auto-rows: 125px;
+    /* Chaque ligne fait 125 px de haut */
     gap: 12px;
 }
 
@@ -337,12 +398,16 @@ nav a:hover::after {
 
 #img-galerie-1 {
     grid-column: 1;
+    /* Placée dans la colonne 1 */
     grid-row: 1 / 3;
+    /* S'étend de la ligne 1 jusqu'à la ligne 3 (2 lignes de haut) */
 }
 
 #img-galerie-2 {
     grid-column: 2;
+    /* Colonne 2 */
     grid-row: 1;
+    /* Ligne 1 */
 }
 
 #img-galerie-4 {
@@ -362,6 +427,7 @@ nav a:hover::after {
 
 #img-galerie-6 {
     grid-column: 1 / 3;
+    /* De la colonne 1 à la colonne 3 (2 colonnes de large) */
     grid-row: 3;
 }
 
@@ -369,6 +435,7 @@ nav a:hover::after {
 
     .grille-galerie {
         grid-template-columns: repeat(1, 1fr);
+        /* Une seule colonne */
         grid-auto-rows: 160px;
     }
 
@@ -380,7 +447,9 @@ nav a:hover::after {
     #img-galerie-5,
     #img-galerie-6 {
         grid-column: auto;
+        /* Placement automatique en colonne */
         grid-row: auto;
+        /* Placement automatique en ligne */
     }
 }
 
@@ -424,13 +493,15 @@ form {
 .ligne-champs {
     display: flex;
     flex-direction: column;
-    gap: 15=0px;
+    gap: 15px;
 }
 
 input {
     margin-bottom: 30px;
     border: #B09C88 solid 1px;
+    /* Bordure de 1 px pleine */
     height: 5vh;
+    /* Hauteur : 5% de la hauteur de la fenêtre */
     border-radius: 10px;
 }
 
@@ -440,10 +511,12 @@ button {
     padding: 10px;
     border-radius: 20px;
     border: none;
+    /* Supprime la bordure par défaut */
 }
 
 section.reservation h2+p {
     font-size: 0.5em;
+    /* Texte à 50% de la taille du parent (petit) */
 }
 
 @media (min-width: 768px) {
@@ -460,6 +533,7 @@ section.reservation h2+p {
 
     .texte-en-tete-section {
         flex: 1;
+        /* Prend une part de l'espace disponible */
         max-width: 40vw;
         padding-left: 0px;
     }
@@ -472,8 +546,11 @@ section.reservation h2+p {
     .ligne-champs {
         display: grid;
         grid-template-columns: 1fr 1fr;
+        /* 2 colonnes égales */
         grid-template-rows: auto auto;
+        /* 2 lignes de hauteur automatique */
         grid-auto-flow: column;
+        /* Les champs se placent cote à cote*/
         gap: 10px;
     }
 }
@@ -526,6 +603,7 @@ h2 {
 .compte {
     display: flex;
     align-items: center;
+    /* Centré verticalement */
     gap: 15px;
     margin-top: 15px;
 }
@@ -534,9 +612,12 @@ h2 {
     width: 45px;
     height: 45px;
     border-radius: 50%;
+    /* Arrondi à 50% : image ronde */
     object-fit: cover;
+    /* Recadre sans déformer */
 }
 
+/* Pseudo et date : :last-child = le dernier paragraphe (la date) */
 .pseudo-date p:last-child {
     color: var(--creme-texte);
 }
@@ -604,6 +685,7 @@ footer {
     text-align: center;
     padding-top: 20px;
     border-top: 1px solid var(--creme-texte);
+    /* Trait de séparation de 1 px au-dessus */
 }
 
 .footer-bas p {
@@ -616,9 +698,12 @@ footer {
 @media screen and (min-width: 768px) {
     .footer-haut {
         flex-direction: row;
+        /* Colonnes côte à côte */
         align-items: flex-start;
+        /* Alignées en haut */
         justify-content: space-between;
         text-align: left;
+        /* Texte aligné à gauche */
     }
 
     .logo-footer {
