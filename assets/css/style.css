@@ -155,7 +155,7 @@ nav a:hover::after {
     /* Le trait prend toute la largeur du lien */
 }
 
-@media (max-width: 768px) {
+@media screen and (max-width: 768px) {
 
     header {
         position: static;
@@ -237,7 +237,7 @@ nav a:hover::after {
     color: white;
 }
 
-@media (max-width: 768px) {
+@media screen and (max-width: 768px) {
     .hero {
         flex-direction: column-reverse;
         /* Empilé verticalement, ordre inversé (image au-dessus du texte) */
@@ -350,7 +350,7 @@ nav a:hover::after {
 }
 
 
-@media (max-width: 768px) {
+@media screen and (max-width: 768px) {
     .carte-menu {
         flex: 0 0 100%;
         /* Ne grandit ni ne rétrécit, base de 100% : une carte par ligne */
@@ -431,7 +431,7 @@ nav a:hover::after {
     grid-row: 3;
 }
 
-@media (max-width: 768px) {
+@media screen and (max-width: 768px) {
 
     .grille-galerie {
         grid-template-columns: repeat(1, 1fr);
@@ -519,7 +519,7 @@ section.reservation h2+p {
     /* Texte à 50% de la taille du parent (petit) */
 }
 
-@media (min-width: 768px) {
+@media screen and (min-width: 768px) {
     section.reservation {
         flex-direction: row;
         align-items: center;
